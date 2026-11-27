@@ -1,0 +1,27 @@
+"""Theme-aware palette. Every colour is a (light, dark) pair so Light mode actually works."""
+
+BG = ("#F2F3F9", "#090B12")
+SIDEBAR = ("#FFFFFF", "#0D1019")
+SURFACE = ("#FFFFFF", "#121724")
+SURFACE_2 = ("#ECEEF6", "#192132")
+SURFACE_3 = ("#DEE2EF", "#202B40")
+BORDER = ("#D6DAE7", "#263148")
+
+ACCENT = ("#7C4DF0", "#8B5CF6")
+ACCENT_HOVER = ("#6A3DDB", "#7545DE")
+ACCENT_SOFT = ("#E8E0FC", "#241B3D")
+ON_ACCENT = "#FFFFFF"
+
+TEXT = ("#161A26", "#F4F5FB")
+MUTED = ("#5B6478", "#929CB2")
+FAINT = ("#7A839A", "#647089")
+
+GREEN = ("#168A5B", "#42D392")
+RED = ("#C93C48", "#F07178")
+DANGER = ("#F8DADF", "#48232E")
+DANGER_HOVER = ("#F1C2CA", "#67303F")
+
+HERO_BG = ("#EBE4FF", "#211A37")
+HERO_BORDER = ("#CFBFF7", "#45316B")
+HERO_KICKER = ("#6B45C9", "#C7B2FF")
+HERO_SUB = ("#5E5873", "#B7B0C9")
